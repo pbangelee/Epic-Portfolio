@@ -4,7 +4,6 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Resume — Angelee Marshall</title>
-<script>try{var v=sessionStorage.getItem('pt');if(v)document.documentElement.classList.add(v==='soft'?'entering-soft':'entering')}catch(e){}</script>
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 0L14 10L24 12L14 14L12 24L10 14L0 12L10 10Z' fill='%23d9432e'/%3E%3C/svg%3E">
 <meta property="og:title" content="Angelee Marshall — Portfolio">
@@ -17,12 +16,12 @@
 <body>
 
 <nav aria-label="Main">
-  <a class="logo" href="index.html#home"><span class="logo-mark"></span>ANGELEE MARSHALL</a>
+  <a class="logo" href="index.html#home" aria-label="Angelee Marshall, home"><span class="logo-stack" aria-hidden="true"><span>Angelee</span><span>Marshall</span></span></a>
   <ul>
-    <li><a href="work.html"><span class="nav-num">01</span>Work</a></li>
-    <li><a href="about.html"><span class="nav-num">02</span>About</a></li>
-    <li><a href="resume.html" class="active" aria-current="page"><span class="nav-num">03</span>Resume</a></li>
-    <li><a href="contact.html"><span class="nav-num">04</span>Contact</a></li>
+    <li><a href="work.html">Work</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="resume.html" class="active" aria-current="page">Resume</a></li>
+    <li><a href="contact.html">Contact</a></li>
   </ul>
   <div class="nav-progress"><div class="nav-progress-bar"></div></div>
 </nav>
@@ -32,9 +31,6 @@
   <div class="rs-hero-inner reveal">
     <p class="about-kicker">Resume</p>
     <h1>RESUME</h1>
-    <p class="rs-note" aria-hidden="true">follow the thread
-      <svg viewBox="0 0 60 60"><path d="M10 6 C 44 8, 52 30, 30 52" /><path d="M30 52 L 28 36 M30 52 L 44 44" /></svg>
-    </p>
     <p class="rs-sub">Design &amp; technology, with people at the center.</p>
     <div class="rs-actions">
       <a class="about-cta" href="angelee-resume.pdf" download><span class="about-cta-text">Download PDF</span><span class="about-cta-arrow" aria-hidden="true">&darr;</span></a>
@@ -66,7 +62,7 @@
       <path class="thread-base" d="M12 0 C 6 100, 18 200, 12 300 S 6 500, 12 600 S 18 800, 12 900 L 12 1000" vector-effect="non-scaling-stroke"/>
       <path class="thread-prog" pathLength="1" d="M12 0 C 6 100, 18 200, 12 300 S 6 500, 12 600 S 18 800, 12 900 L 12 1000" vector-effect="non-scaling-stroke"/>
     </svg>
-    <span class="thread-pen" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 0L14 10L24 12L14 14L12 24L10 14L0 12L10 10L12 0Z" fill="currentColor"/></svg></span>
+    <span class="thread-pen" aria-hidden="true"></span>
     <article class="tl-item reveal is-open" data-cats="tech creative">
       <span class="tl-node" aria-hidden="true"></span>
       <div class="tl-card">
@@ -158,7 +154,7 @@
   <div class="rs-edu-grid">
     <article class="edu-card reveal" style="--r:-1.5deg">
       <span class="tape tape--red"></span>
-      <p class="hand-caption">BYU Marriott School of Business</p>
+      <p class="edu-school">BYU Marriott School of Business</p>
       <h3>Bachelor of Science in Pre-Business</h3>
       <p class="edu-meta">Provo, UT &middot; Apr 2027 &middot; GPA 3.92/4.00</p>
       <ul>
@@ -168,7 +164,7 @@
     </article>
     <article class="edu-card reveal" style="--r:1.5deg">
       <span class="tape"></span>
-      <p class="hand-caption">BYU&ndash;Hawaii</p>
+      <p class="edu-school">BYU&ndash;Hawaii</p>
       <h3>Computer Science &middot; Minor in Entrepreneurship and Film</h3>
       <p class="edu-meta">Laie, HI &middot; Jan 2023 &ndash; Dec 2024 &middot; GPA 4.0/4.0</p>
       <ul>
@@ -185,7 +181,7 @@
     <p class="about-kicker">Skills &amp; interests</p>
     <h2 id="skills-title">My <em>toolbox.</em></h2>
   </div>
-  <div class="skills-wrap reveal"><div class="skill-group"><p class="hand-caption">data</p><ul><li class="skill" style="--r:-3deg">SQL</li><li class="skill" style="--r:2deg">Tableau</li><li class="skill" style="--r:-2deg">Excel</li><li class="skill" style="--r:3deg">Python</li></ul></div><div class="skill-group"><p class="hand-caption">web</p><ul><li class="skill" style="--r:-2deg">HTML/CSS</li></ul></div><div class="skill-group"><p class="hand-caption">creative</p><ul><li class="skill" style="--r:2deg">Premiere Pro</li><li class="skill" style="--r:-3deg">After Effects</li><li class="skill" style="--r:3deg">Photoshop</li><li class="skill" style="--r:-2deg">Illustrator</li><li class="skill" style="--r:2deg">Lightroom</li></ul></div></div>
+  <div class="skills-wrap reveal"><div class="skill-group"><p class="skill-label">Data</p><ul><li class="skill" style="--r:-3deg">SQL</li><li class="skill" style="--r:2deg">Tableau</li><li class="skill" style="--r:-2deg">Excel</li><li class="skill" style="--r:3deg">Python</li></ul></div><div class="skill-group"><p class="skill-label">Web</p><ul><li class="skill" style="--r:-2deg">HTML/CSS</li></ul></div><div class="skill-group"><p class="skill-label">Creative</p><ul><li class="skill" style="--r:2deg">Premiere Pro</li><li class="skill" style="--r:-3deg">After Effects</li><li class="skill" style="--r:3deg">Photoshop</li><li class="skill" style="--r:-2deg">Illustrator</li><li class="skill" style="--r:2deg">Lightroom</li></ul></div></div>
   <p class="rs-interests reveal">Interests: cultural dance and performance, video, graphic design, technological innovation.</p>
 </section>
 
@@ -210,7 +206,7 @@
   <h2><a href="contact.html">Let&rsquo;s talk</a></h2>
   <p>Available for select projects.</p>
   <div class="contact-links">
-    <a href="mailto:angeleeb@byu.edu">angeleeb@byu.edu</a>
+    <a href="mailto:pbangelee@gmail.com">pbangelee@gmail.com</a>
     <a href="https://www.linkedin.com/in/angelee-marshall" target="_blank" rel="noopener">LinkedIn</a>
     <a href="angelee-resume.pdf" download>Resume (PDF)</a>
   </div>
