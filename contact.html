@@ -4,7 +4,6 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Contact — Angelee Marshall</title>
-<script>try{var v=sessionStorage.getItem('pt');if(v)document.documentElement.classList.add(v==='soft'?'entering-soft':'entering')}catch(e){}</script>
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 0L14 10L24 12L14 14L12 24L10 14L0 12L10 10Z' fill='%23d9432e'/%3E%3C/svg%3E">
 <meta property="og:title" content="Angelee Marshall — Portfolio">
@@ -17,12 +16,12 @@
 <body>
 
 <nav aria-label="Main">
-  <a class="logo" href="index.html#home"><span class="logo-mark"></span>ANGELEE MARSHALL</a>
+  <a class="logo" href="index.html#home" aria-label="Angelee Marshall, home"><span class="logo-stack" aria-hidden="true"><span>Angelee</span><span>Marshall</span></span></a>
   <ul>
-    <li><a href="work.html"><span class="nav-num">01</span>Work</a></li>
-    <li><a href="about.html"><span class="nav-num">02</span>About</a></li>
-    <li><a href="resume.html"><span class="nav-num">03</span>Resume</a></li>
-    <li><a href="contact.html" class="active" aria-current="page"><span class="nav-num">04</span>Contact</a></li>
+    <li><a href="work.html">Work</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="resume.html">Resume</a></li>
+    <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
   </ul>
   <div class="nav-progress"><div class="nav-progress-bar"></div></div>
 </nav>
@@ -32,9 +31,6 @@
   <div class="ct-hero-inner reveal">
     <p class="about-kicker">Contact</p>
     <h1>CONTACT</h1>
-    <p class="rs-note" aria-hidden="true">say hello
-      <svg viewBox="0 0 60 60"><path d="M10 6 C 44 8, 52 30, 30 52" /><path d="M30 52 L 28 36 M30 52 L 44 44" /></svg>
-    </p>
     <p class="rs-sub">Let&rsquo;s build something with people at the center.</p>
   </div>
 </header>
@@ -46,8 +42,8 @@
 
     <div class="ct-links">
       <div class="contact-row">
-        <a class="contact-main" href="mailto:angeleeb@byu.edu"><span class="contact-label">Email</span><span class="contact-value">angeleeb@byu.edu</span><span class="contact-go" aria-hidden="true">&rarr;</span></a>
-        <button class="copy-btn" type="button" data-copy="angeleeb@byu.edu" aria-live="polite">Copy</button>
+        <a class="contact-main" href="mailto:pbangelee@gmail.com"><span class="contact-label">Email</span><span class="contact-value">pbangelee@gmail.com</span><span class="contact-go" aria-hidden="true">&rarr;</span></a>
+        <button class="copy-btn" type="button" data-copy="pbangelee@gmail.com" aria-live="polite">Copy</button>
       </div>
       <div class="contact-row">
         <a class="contact-main" href="https://www.linkedin.com/in/angelee-marshall" target="_blank" rel="noopener"><span class="contact-label">LinkedIn</span><span class="contact-value">angelee-marshall</span><span class="contact-go" aria-hidden="true">&rarr;</span></a>
@@ -58,32 +54,17 @@
     </div>
   </div>
 
-  <form class="postcard reveal" data-postcard novalidate>
-    <span class="tape tape--red"></span>
-    <div class="postcard-head">
-      <p class="hand-caption">Dear Angelee,</p>
-      <div class="pc-stamp" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 0L14 10L24 12L14 14L12 24L10 14L0 12L10 10L12 0Z" fill="currentColor"/></svg></div>
-    </div>
-
-    <fieldset class="pc-topics">
-      <legend>I&rsquo;m writing about</legend>
-      <div class="pc-chips"><input type="radio" name="topic" id="t1" value="A project" checked><label for="t1">A project</label><input type="radio" name="topic" id="t2" value="A role or internship"><label for="t2">A role or internship</label><input type="radio" name="topic" id="t3" value="Collaborating"><label for="t3">Collaborating</label><input type="radio" name="topic" id="t4" value="Just saying hi"><label for="t4">Just saying hi</label></div>
-    </fieldset>
-
-    <label class="pc-field"><span>My message</span>
-      <textarea name="message" rows="6" placeholder="Tell me what you&rsquo;re thinking about&hellip;"></textarea>
-    </label>
-
-    <label class="pc-field pc-field--name"><span>From</span>
-      <input type="text" name="name" autocomplete="name" placeholder="Your name">
-    </label>
-
-    <div class="pc-actions">
-      <button class="about-cta" type="submit"><span class="about-cta-text">Open in my email</span><span class="about-cta-arrow" aria-hidden="true">&rarr;</span></button>
-      <button class="pc-copy" type="button">Copy message</button>
-    </div>
-    <p class="pc-status" role="status" aria-live="polite"></p>
-  </form>
+  <section class="chat reveal" aria-label="Message Angelee">
+    <div class="chat-head"><span class="chat-avatar" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><div><b>Email helper</b><span>Drafts an email to Angelee. She replies herself.</span></div></div>
+    <div class="chat-log" data-chat-log aria-live="polite"></div>
+    <div class="chat-chips" data-chat-chips hidden></div>
+    <form class="chat-input" data-chat-form hidden>
+      <label class="visually-hidden" for="chat-text">Your message</label>
+      <textarea id="chat-text" rows="1" placeholder="Type a message"></textarea>
+      <button type="submit" aria-label="Send"><span aria-hidden="true">&uarr;</span></button>
+    </form>
+    <p class="chat-foot" data-chat-foot hidden></p>
+  </section>
 </section>
 </main>
 
