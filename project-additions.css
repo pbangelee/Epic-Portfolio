@@ -1,0 +1,29 @@
+/* Two real project showcases, scoped to their own stages. */
+.project-button.cw-project-link:hover .project-open,.project-button.sr-project-link:hover .project-open{background:var(--ink);color:var(--bg);transform:rotate(45deg)}
+.cw-stage-copy strong{font-size:clamp(34px,5.5vw,78px)}
+.cw-stage-back{top:7%;right:3%;width:49%;transform:translate(var(--mx),var(--my)) rotate(6deg)}
+.cw-stage-front{top:34%;right:4%;width:62%;transform:translate(calc(var(--mx)*-1),calc(var(--my)*-1)) rotate(-4deg)}
+.sr-stage{background:#122f4b;color:#f8f3e8}
+.sr-card-copy{position:absolute;left:5%;top:25%;width:36%;z-index:4}
+.sr-card-copy>span{font-size:10px;font-weight:750;letter-spacing:1.6px;color:#f4b987}
+.sr-card-copy strong{display:block;font-size:clamp(36px,5.3vw,74px);font-family:'Cormorant Garamond',Georgia,serif;line-height:1;letter-spacing:-.045em;font-weight:500;margin:14px 0 20px}
+.sr-card-copy strong i{color:#ffb77c;font-weight:500}
+.sr-card-copy p{font-size:16px;line-height:1.55;color:#d9e1e9}
+.sr-card-window{position:absolute;overflow:hidden;line-height:0;border:1px solid #b4c4d660;border-radius:10px;background:#fff;box-shadow:0 20px 42px #071a2d66;transition:transform .55s cubic-bezier(.2,.8,.2,1)}
+.sr-card-window img{width:100%;height:auto;display:block}
+.sr-card-hero{width:53%;right:3%;top:10%;transform:translate(var(--mx),var(--my)) rotate(3deg)}
+.sr-card-admin{width:46%;right:12%;top:56%;transform:translate(calc(var(--mx)*-1),calc(var(--my)*-1)) rotate(-3deg);z-index:2}
+.sr-card-phone{width:13%;right:4%;top:40%;border:3px solid #f7f3ed;border-radius:20px;z-index:3;transform:translate(var(--mx),var(--my)) rotate(4deg)}
+@media(hover:hover){.sr-project-link:hover .sr-card-hero{transform:translate(var(--mx),var(--my)) rotate(4deg) translateY(-6px)}.sr-project-link:hover .sr-card-admin{transform:translate(calc(var(--mx)*-1),calc(var(--my)*-1)) rotate(-1deg) translateY(-6px)}.sr-project-link:hover .sr-card-phone{transform:translate(var(--mx),var(--my)) rotate(0deg) translateY(-7px)}}
+@media(max-width:650px){
+  .cw-stage-copy{top:12%;left:6%;width:88%}.cw-stage-copy strong{font-size:clamp(38px,11vw,47px);margin:9px 0}.cw-stage-copy p{font-size:13px}.cw-stage-back{top:42%;right:5%;width:75%}.cw-stage-front{top:57%;right:6%;width:88%}
+  .sr-card-copy{top:12%;left:6%;width:88%}.sr-card-copy strong{font-size:clamp(35px,10vw,44px);margin:8px 0}.sr-card-copy strong br{display:none}.sr-card-copy p{font-size:13px}.sr-card-copy p br{display:none}.sr-card-hero{width:85%;top:40%;right:5%}.sr-card-admin{width:75%;top:67%;right:15%}.sr-card-phone{width:23%;top:58%;right:3%;border-radius:13px}
+}
+/* Compact homepage cards present the work itself, without miniature headlines. */
+.selected-work--home .cw-stage-copy,.selected-work--home .sr-card-copy,.selected-work--home .cw-stage-pill{display:none}
+.selected-work--home .cw-stage-back{top:10%;right:5%;width:84%}
+.selected-work--home .cw-stage-front{top:35%;right:4%;width:93%}
+.selected-work--home .sr-card-hero{top:13%;right:5%;width:91%}
+.selected-work--home .sr-card-admin{top:57%;right:15%;width:79%}
+.selected-work--home .sr-card-phone{top:40%;right:3%;width:23%;border-radius:13px}
+@media(prefers-reduced-motion:reduce){.sr-card-window,.cw-stage-window{transition:none!important}}
